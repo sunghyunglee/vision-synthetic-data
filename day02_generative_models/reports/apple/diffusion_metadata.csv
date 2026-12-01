@@ -1,0 +1,2 @@
+﻿file,method,dataset,model,prompt,seed,steps,guidance,width,height,approved
+strong_light_seed102_step4.png,diffusion,apple,stabilityai/sd-turbo,"a single red apple on a clean white background, centered object, realistic product photography, strong overhead lighting and reflections",102,4,0.0,512,512,pending
